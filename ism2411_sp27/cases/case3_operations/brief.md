@@ -69,7 +69,7 @@ Two files, July–December 2026. You need both to answer the question.
 
    Your cleaning table must reconcile the row counts before and after the join.
 3. **README.** On GitHub, create `case3_operations/README.md` from the [README template](../templates/README_template.md); the technical guide, section 11, gives the steps.
-4. **Submit in Canvas** the GitHub **permalink** to your notebook: open `analysis.ipynb` on GitHub and select **⋯ → Copy permalink**. Create the README first, because the permalink pins your repository as it is at that moment.
+4. **Submit in Canvas** one Website URL: your `case3_operations` folder at the commit you are submitting. Create the README first, and make sure it links to your notebook. Then open `analysis.ipynb` on GitHub, select **⋯ → Copy permalink**, and edit the copied address: change `/blob/` to `/tree/` and delete `/analysis.ipynb` from the end. The result has the shape `https://github.com/<you>/ism2411/tree/<commit-id>/case3_operations` (a pattern, not a real address). Open it in a private browser window: you should see the folder, with your README shown below the file list. The commit ID pins your repository as it is at that moment, so later portfolio revisions don't change what you submitted.
 
 ## Technical help for this case
 

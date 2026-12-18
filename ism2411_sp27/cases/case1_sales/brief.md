@@ -77,7 +77,7 @@ File: `sales_transactions.csv`, one row per transaction line, calendar year 2026
    7. The verification checklist
    8. The AI decision record (about 200–300 words)
 4. **README.** On GitHub, create `case1_sales/README.md` from the [README template](../templates/README_template.md); the technical guide, section 11, gives the steps.
-5. **Submit in Canvas** the GitHub **permalink** to your notebook: open `analysis.ipynb` on GitHub and select **⋯ → Copy permalink**. Create the README first, because the permalink pins your repository as it is at that moment.
+5. **Submit in Canvas** one Website URL: your `case1_sales` folder at the commit you are submitting. Create the README first, and make sure it links to your notebook. Then open `analysis.ipynb` on GitHub, select **⋯ → Copy permalink**, and edit the copied address: change `/blob/` to `/tree/` and delete `/analysis.ipynb` from the end. The result has the shape `https://github.com/<you>/ism2411/tree/<commit-id>/case1_sales` (a pattern, not a real address). Open it in a private browser window: you should see the folder, with your README shown below the file list. The commit ID pins your repository as it is at that moment, so later portfolio revisions don't change what you submitted.
 
 ## Technical help for this case
 

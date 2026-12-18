@@ -55,9 +55,9 @@ You never paste a password or token into a notebook. **Never put passwords, API 
 ## 5. Submitting a GitHub URL
 
 - **Labs:** after you save, Colab opens your notebook on GitHub in a new tab. Copy that page's address, for example `https://github.com/<you>/ism2411/blob/main/labs/lab02_values_lists_dicts.ipynb`.
-- **Cases:** open `analysis.ipynb` on GitHub, select **⋯ → Copy permalink**, and submit that. A permalink includes your commit ID, so it points to exactly the version you submitted; later portfolio revisions don't change it. Create your case README *before* you copy the permalink.
+- **Cases:** submit your case folder at a specific commit. Create your case README first. Then open `analysis.ipynb` on GitHub, select **⋯ → Copy permalink**, change `/blob/` to `/tree/` in the copied address, and delete `/analysis.ipynb` from its end. The result has the shape `https://github.com/<you>/ism2411/tree/<commit-id>/case1_sales` (a pattern, not a real address). The commit ID makes it a permalink: it points to exactly the version you submitted, and later portfolio revisions don't change it.
 
-Before submitting, open the URL in a private (incognito) browser window. If you can't see the file there, neither can your grader: check that the repository is public.
+Before submitting, open the URL in a private (incognito) browser window. If you can't see the notebook (or, for a case, the folder) there, neither can your grader: check that the repository is public.
 
 ## 6. Loading data
 
